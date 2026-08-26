@@ -20,9 +20,9 @@ A aplicação busca apresentar essas informações de forma simples, organizada 
 
 ---
 
-## ⚙️ Funcionalidades
+##  Funcionalidades
 
-### 🏃 Registro de caminhadas
+### Registro de caminhadas
 
 O usuário pode cadastrar uma nova caminhada informando:
 
@@ -31,7 +31,7 @@ O usuário pode cadastrar uma nova caminhada informando:
 * Distância percorrida em quilômetros;
 * Peso atual em quilogramas.
 
-### 🔥 Cálculo de calorias
+###  Cálculo de calorias
 
 As calorias gastas são estimadas utilizando a fórmula:
 
@@ -41,19 +41,19 @@ Exemplo:
 
 > Uma pessoa com 60 kg que percorreu 5 km teria uma estimativa de 210 calorias.
 
-### 📋 Histórico
+### Histórico
 
 O aplicativo apresenta uma lista com as caminhadas registradas, permitindo consultar as atividades anteriores.
 
-### ✏️ Edição
+### Edição
 
 É possível editar informações de uma caminhada já cadastrada.
 
-### 🗑️ Exclusão
+### Exclusão
 
 O usuário pode excluir uma caminhada do histórico.
 
-### 💾 Armazenamento local
+### Armazenamento local
 
 Os dados são armazenados localmente no dispositivo em um arquivo:
 
@@ -63,7 +63,7 @@ Para isso, o projeto utiliza o pacote **path_provider**.
 
 ---
 
-## 🎨 Interface
+## Interface
 
 O aplicativo possui suporte para:
 
@@ -79,7 +79,7 @@ A interface utiliza `ThemeData.light().copyWith()` e `ThemeData.dark().copyWith(
 
 ---
 
-## 🏗️ Estrutura do projeto
+## Estrutura do projeto
 
 O projeto utiliza uma organização baseada no padrão **MVC**:
 
@@ -102,13 +102,13 @@ lib/
     └── file.dart
 ```
 
-## 📱 Tela inicial
+##  Tela inicial
 
 Ao iniciar o aplicativo, o usuário visualiza uma tela de Splash contendo o ícone do aplicativo e a opção de entrar na aplicação.
 
 ---
 
-## 📌 Conceitos utilizados
+## Conceitos utilizados
 
 Durante o desenvolvimento foram aplicados conceitos importantes de programação e desenvolvimento mobile:
 
@@ -126,7 +126,7 @@ Durante o desenvolvimento foram aplicados conceitos importantes de programação
 
 ---
 
-## 🚀 Como executar o projeto
+##  Como executar o projeto
 
 ### 1. Instalar o Flutter
 
@@ -164,7 +164,7 @@ flutter run -d windows
 
 ---
 
-## 📦 Dependências
+##  Dependências
 
 A principal dependência utilizada para o armazenamento local é:
 
@@ -178,7 +178,7 @@ dependencies:
 
 ---
 
-## 👩‍💻 Projeto
+## Projeto
 
 **Caminhadas × Calorias**
 
